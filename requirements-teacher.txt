@@ -1,0 +1,5 @@
+# Optional frozen foundation-teacher adapter; baseline requirements remain separate.
+transformers==4.57.1
+huggingface-hub==0.36.0
+tokenizers>=0.22.0,<0.23.0
+safetensors>=0.4.3

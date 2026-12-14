@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/hustvl/EVA-X",
+  "revision": "eedd642c85339b25682ceb574b644cb9afe88e62",
+  "files": {
+    "eva_x.py": {
+      "url": "https://raw.githubusercontent.com/hustvl/EVA-X/eedd642c85339b25682ceb574b644cb9afe88e62/eva_x.py",
+      "sha256": "5c21eb02cd977c35d4b8cf2984081b88b73db49953c1b4c2235f30df29df8219"
+    },
+    "LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/hustvl/EVA-X/eedd642c85339b25682ceb574b644cb9afe88e62/LICENSE.txt",
+      "sha256": "760939b000194d04548ede6a857bbe735d1695d8422ec85955c8e2bd7f4b95c5"
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/hustvl/EVA-X/eedd642c85339b25682ceb574b644cb9afe88e62/README.md",
+      "sha256": "04961ea78638d095c8647bc0059c0f6943c76aa86a235134fd924949f3620777"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "arch": "densenet121",
+  "pooling": "mean",
+  "img_size": 224,
+  "resize_mode": "letterbox",
+  "batch_size": 8,
+  "accum_steps": 2,
+  "max_views": 2,
+  "epochs": 40,
+  "warmup_epochs": 3,
+  "loss": "bce",
+  "pretrained": false,
+  "out": "outputs/densenet121"
+}

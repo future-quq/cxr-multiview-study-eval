@@ -1,0 +1,14 @@
+{
+  "arch": "efficientnet_v2_s",
+  "pooling": "attention",
+  "img_size": 320,
+  "resize_mode": "letterbox",
+  "batch_size": 4,
+  "accum_steps": 4,
+  "max_views": 2,
+  "epochs": 40,
+  "warmup_epochs": 3,
+  "loss": "bce",
+  "pretrained": false,
+  "out": "outputs/efficientnet_v2_s"
+}
