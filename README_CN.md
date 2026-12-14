@@ -108,6 +108,13 @@ python scripts/selftest.py --device cpu
 
 ---
 
+## 贡献者
+
+- **future-quq**
+- **sky**
+
+---
+
 ## 许可与致谢
 
 - 本仓库原创代码基于 [MIT License](LICENSE) 开源。

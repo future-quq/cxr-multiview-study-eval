@@ -140,6 +140,13 @@ While this project established strong engineering discipline and reproducible em
 
 ---
 
+## Contributors
+
+- **future-quq**
+- **sky**
+
+---
+
 ## Acknowledgments & Licensing
 
 - Repository code is released under the [MIT License](LICENSE).
